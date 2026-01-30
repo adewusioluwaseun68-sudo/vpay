@@ -1,0 +1,101 @@
+#parent{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-color: rgba(223, 189, 86, 0.397);
+    display: flex;
+    flex-wrap: wrap;
+}
+.logo{
+    position: absolute;
+    margin-left: 3%;
+    margin-top: 1.5%;
+}
+.one{
+    position: absolute;
+    height: 85%;  
+    margin-top: 13%;
+    margin-left: 50%;
+}
+.three{
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 15%;
+    text-decoration: none; 
+    color: #000; 
+    font-family: 'Inter',sans-serif;
+}
+.four{
+    position: absolute;
+    margin-top: 2%;
+    margin-left:25%;
+    text-decoration: none;
+    color: #000;
+    font-family: 'Inter',sans-serif;
+}
+.five{
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 33%;
+    text-decoration: none;
+    color: #000;
+    font-size: 'Inter',sans-serif;
+}
+.six{
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 43%;
+    text-decoration: none;
+    color: black;
+    font-family: 'Inter',sans-serif;
+}
+.seven{
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 85%;
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    padding: 1%;
+    border-radius: 5px;
+    width: 7%;
+    font-family: 'Inter',sans-serif;
+}
+.eight{
+    position: absolute;
+    margin-top: 20%;
+    margin-left: 15%;
+    font-size: 50px;
+    font-family: 'Inter',sans-serif;
+}
+.nine{
+    position: absolute;
+    margin-top: 33%;
+    margin-left: 15%;
+    font-family: 'Inter',sans-serif;
+}
+.ten{
+    position: absolute;
+    margin-top: 40%;
+    margin-left: 15%;
+    color: white;
+    text-decoration: none;
+    background-color: red;
+    padding: 1%;
+    border-radius: 5px;
+    font-family: 'Inter',sans-serif;
+}
+.eleven{
+    position: absolute;
+    margin-top: 41%;
+    margin-left: 33%;
+    color: red;
+    text-decoration: none;
+    font-family: 'Inter',sans-serif;
+}
+body{
+    overflow: hidden;
+}
